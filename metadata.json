@@ -1,0 +1,5 @@
+{
+  "name": "Panel de Tareas Pendientes",
+  "description": "Una aplicación para registrar y gestionar tareas pendientes de alumnos, importando datos desde un archivo Excel. Permite generar reportes en PDF y componer correos electrónicos a través de Gmail.",
+  "requestFramePermissions": []
+}
